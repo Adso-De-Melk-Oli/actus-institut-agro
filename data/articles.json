@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-11-27T05:36:02.529Z",
+ "updatedAt": "2026-11-30T05:35:38.085Z",
  "sources": {
   "montpellier": {
    "ok": true,
-   "actus": 7,
+   "actus": 8,
    "agenda": 10,
    "errors": [],
    "count": 24,
@@ -12,9 +12,9 @@
   "rennes": {
    "ok": true,
    "actus": 5,
-   "agenda": 3,
+   "agenda": 4,
    "errors": [],
-   "count": 23,
+   "count": 25,
    "failDays": 0
   },
   "institut": {
@@ -26,31 +26,20 @@
    "failDays": 0
   },
   "dijon": {
-   "ok": false,
-   "actus": 0,
-   "agenda": 0,
-   "errors": [
-    "actus : aucun contenu trouvé (la page a peut-être changé)"
-   ],
+   "ok": true,
+   "actus": 30,
+   "agenda": 10,
+   "errors": [],
    "count": 35,
-   "problem": "ses actus n'ont pas pu être lues : la page ne contient plus de contenus lisibles (sa mise en page a peut-être changé)",
-   "failDays": 1,
-   "lastFailDay": "2026-11-27",
-   "failingSince": "2026-11-27"
+   "failDays": 0
   },
   "fondation": {
-   "ok": false,
-   "actus": 0,
-   "agenda": 0,
-   "errors": [
-    "actus : aucun contenu trouvé (la page a peut-être changé)",
-    "agenda : aucun contenu trouvé (la page a peut-être changé)"
-   ],
-   "count": 16,
-   "problem": "la page ne contient plus de contenus lisibles (sa mise en page a peut-être changé)",
-   "failDays": 1,
-   "lastFailDay": "2026-11-27",
-   "failingSince": "2026-11-27"
+   "ok": true,
+   "actus": 10,
+   "agenda": 1,
+   "errors": [],
+   "count": 15,
+   "failDays": 0
   }
  },
  "articles": [
@@ -88,6 +77,30 @@
    "id": "ren-ag-soutenance-de-these-delodie-bertrou",
    "source": "rennes",
    "firstSeen": "2026-11-25T05:35:57.502Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Soutenance de thèse d'Emilio Egal",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-demilio-egal",
+   "date": "2026-12-08",
+   "place": "Amphithéâtre Camille Moule, campus de Rennes",
+   "summary": "Dispersion, adaptation locale et introgression chez le saumon Atlantique (Salmo salar)",
+   "id": "ren-ag-soutenance-de-these-demilio-egal",
+   "source": "rennes",
+   "firstSeen": "2026-11-30T05:35:38.085Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Soutenance de thèse de Solène Lemichez",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-solene-lemichez",
+   "date": "2026-12-08",
+   "place": "Amphithéâtre Paul Matagrin, campus de Rennes",
+   "summary": "De la pépinière au laboratoire : la sélection massale de la vigne comme dispositif d’enquête sur les relations entre plantes, microorganismes et savoirs",
+   "id": "ren-ag-soutenance-de-these-de-solene-lemichez",
+   "source": "rennes",
+   "firstSeen": "2026-11-30T05:35:38.085Z",
    "noImage": true
   },
   {
@@ -160,6 +173,18 @@
    "source": "rennes",
    "firstSeen": "2026-11-25T05:35:57.502Z",
    "noImage": true
+  },
+  {
+   "kind": "actu",
+   "title": "Fête de la science : vivante, captivante, ludique...",
+   "url": "https://institut-agro-dijon.fr/actualites/la-science-vivante-captivante-ludique",
+   "date": "2026-11-28T07:57:00.000Z",
+   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/8/2/csm_FDS26_affiche_print_297x420_RVB_a7e426d4b1.jpg",
+   "summary": "La Fête de la science est une occasion de découvrir le monde des sciences et de rencontrer les femmes et les hommes qui font la science d'aujourd'hui.L'Institut Agro Dijon participera les 10 et 11…",
+   "id": "dij-la-science-vivante-captivante-ludique",
+   "source": "dijon",
+   "firstSeen": "2026-10-24T14:19:18.677Z",
+   "seed": true
   },
   {
    "kind": "agenda",
@@ -531,18 +556,6 @@
    "id": "ren-erasmusdays2026",
    "image": "https://www.institut-agro-rennes-angers.fr/sites/www.institut-agro-rennes-angers.fr/files/images/actualites/bandeaux/Bandeau-Erasmus-days-2026.png",
    "firstSeen": "2026-10-21T00:00:00.000Z"
-  },
-  {
-   "kind": "actu",
-   "title": "Fête de la science : vivante, captivante, ludique...",
-   "url": "https://institut-agro-dijon.fr/actualites/la-science-vivante-captivante-ludique",
-   "date": "2026-10-10T06:57:00.000Z",
-   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/8/2/csm_FDS26_affiche_print_297x420_RVB_a7e426d4b1.jpg",
-   "summary": "La Fête de la science est une occasion de découvrir le monde des sciences et de rencontrer les femmes et les hommes qui font la science d'aujourd'hui.L'Institut Agro Dijon participera les 10 et 11…",
-   "id": "dij-la-science-vivante-captivante-ludique",
-   "source": "dijon",
-   "firstSeen": "2026-10-24T14:19:18.677Z",
-   "seed": true
   },
   {
    "date": "2026-10-10",
@@ -1275,17 +1288,6 @@
    "source": "dijon",
    "firstSeen": "2026-10-24T14:19:18.677Z",
    "seed": true
-  },
-  {
-   "kind": "actu",
-   "title": "Plantes de services : un levier stratégique pour la transition agroécologique et la durabilité des systèmes agricoles",
-   "url": "https://fondation-institut-agro.fr/plantes-de-services-levier-strategique-transition/",
-   "date": "2025-11-27T13:59:51.000Z",
-   "summary": "La Chaire Semences pour demain a organisé le 9 octobre une journée filière dédiée aux plantes de services, en présence d’environ 200 participants issus de la recherche, de la filière semences et du…",
-   "id": "fon-plantes-de-services-levier-strategique-transition",
-   "source": "fondation",
-   "image": "https://fondation-institut-agro.fr/wp-content/uploads/2025/11/Photo-bandeau-actu-web.avif",
-   "firstSeen": "2026-10-21T00:00:00.000Z"
   }
  ]
 }
