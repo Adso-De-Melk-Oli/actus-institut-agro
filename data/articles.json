@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T05:36:14.603Z",
+ "updatedAt": "2026-12-01T23:06:57.615Z",
  "sources": {
   "montpellier": {
    "ok": true,
@@ -12,9 +12,9 @@
   "rennes": {
    "ok": true,
    "actus": 5,
-   "agenda": 4,
+   "agenda": 5,
    "errors": [],
-   "count": 25,
+   "count": 28,
    "failDays": 0
   },
   "institut": {
@@ -34,17 +34,12 @@
    "failDays": 0
   },
   "fondation": {
-   "ok": false,
-   "actus": 0,
+   "ok": true,
+   "actus": 10,
    "agenda": 1,
-   "errors": [
-    "actus : https://fondation-institut-agro.fr/feed/ injoignable (pas de réponse en 20 s)"
-   ],
-   "count": 15,
-   "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
-   "failDays": 1,
-   "lastFailDay": "2026-12-01",
-   "failingSince": "2026-12-01"
+   "errors": [],
+   "count": 17,
+   "failDays": 0
   }
  },
  "articles": [
@@ -57,7 +52,7 @@
    "title": "Colloque “Décalage entre risque climatique modélisé et perçu : Comment concilier données scientifiques et savoirs locaux pour une agriculture résiliente ?”",
    "url": "https://fondation-institut-agro.fr/event/colloque-decalage-entre-risque-climatique-modelise-et-percu-comment-concilier-donnees-scientifiques-et-savoirs-locaux-pour-une-agriculture-resiliente/",
    "id": "fon-ag-colloque-risque-climatique",
-   "image": "https://fondation-institut-agro.fr/wp-content/uploads/2026/09/Colloque-DECALAGE-ENTRE-RISQUE-CLIMATIQUE-MODELISE-ET-PERCU-janvier-2027-1024x1024.avif",
+   "image": "https://fondation-institut-agro.fr/wp-content/uploads/2026/09/Colloque-DECALAGE-ENTRE-RISQUE-CLIMATIQUE-MODELISE-ET-PERCU-janvier-2027.avif",
    "firstSeen": "2026-10-21T00:00:00.000Z"
   },
   {
@@ -74,6 +69,18 @@
   },
   {
    "kind": "agenda",
+   "title": "Soutenance de thèse d'Emma Wolton",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-demma-wolton",
+   "date": "2026-12-17",
+   "place": "Amphithéâtre Rachel Carson, campus d'Angers",
+   "summary": "Repenser la solastalgie au-delà de l’individu : appartenance collective aux territoires et expériences sensibles du paysage et de l’environnement",
+   "id": "ren-ag-soutenance-de-these-demma-wolton",
+   "source": "rennes",
+   "firstSeen": "2026-12-01T23:06:57.615Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
    "title": "Soutenance de thèse d'Élodie Bertrou",
    "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-delodie-bertrou",
    "date": "2026-12-14",
@@ -82,6 +89,30 @@
    "id": "ren-ag-soutenance-de-these-delodie-bertrou",
    "source": "rennes",
    "firstSeen": "2026-11-25T05:35:57.502Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Soutenance de thèse de Quentin Josset",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-quentin-josset",
+   "date": "2026-12-10",
+   "place": "Amphithéâtre Camille Moule, campus de Rennes",
+   "summary": "De l’eau douce au premier retour en rivière : quatre décennies de changements dans l’histoire de vie de la truite de mer (Salmo trutta).",
+   "id": "ren-ag-soutenance-de-these-de-quentin-josset",
+   "source": "rennes",
+   "firstSeen": "2026-12-01T23:06:57.615Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Soutenance de thèse de Coralie Tirlemont",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-coralie-tirlemont",
+   "date": "2026-12-09",
+   "place": "Amphithéâtre Paul Matagrin, campus de Rennes",
+   "summary": "Identifier des stratégies d’adaptation et d’atténuation des élevages de porcs pour limiter leur vulnérabilité au changement climatique.",
+   "id": "ren-ag-soutenance-de-these-de-coralie-tirlemont",
+   "source": "rennes",
+   "firstSeen": "2026-12-01T23:06:57.615Z",
    "noImage": true
   },
   {
@@ -145,6 +176,17 @@
    "noImage": true
   },
   {
+   "kind": "actu",
+   "title": "Les lives thématiques de l'Institut Agro Dijon",
+   "url": "https://institut-agro-dijon.fr/actualites/les-lives-thematiques-de-linstittut-agro-dijon",
+   "summary": "Le concept est simple : une présentation par thématique et la possibilité de poser toutes vos questions.19 novembre 2026 “Ingénieur agro par apprentissage” à partir de 18H30 sur notre chaine…",
+   "id": "dij-les-lives-thematiques-de-linstittut-agro-dijon",
+   "source": "dijon",
+   "firstSeen": "2026-11-04T05:36:11.700Z",
+   "date": "2026-12-01T13:41:00.000Z",
+   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/b/4/csm_JPO25_bandeauWEB_fc759c2478.png"
+  },
+  {
    "kind": "agenda",
    "title": "Soutenance de thèse de Julie Legrix",
    "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-julie-legrix",
@@ -178,6 +220,28 @@
    "source": "rennes",
    "firstSeen": "2026-11-25T05:35:57.502Z",
    "noImage": true
+  },
+  {
+   "kind": "actu",
+   "title": "Un partenariat solidaire au service des étudiants",
+   "url": "https://fondation-institut-agro.fr/un-partenariat-solidaire-au-service-des-etudiants/",
+   "date": "2026-11-30T12:21:46.000Z",
+   "summary": "Dans le cadre de son programme Solidarité, attractivité, mobilité, la Fondation de l’Institut Agro, poursuit son engagement en faveur de l’égalité des chances.Grâce au partenariat avec la Fondation…",
+   "id": "fon-un-partenariat-solidaire-au-service-des-etudiants",
+   "source": "fondation",
+   "firstSeen": "2026-12-01T23:06:57.615Z",
+   "image": "https://fondation-institut-agro.fr/wp-content/uploads/2026/11/remise-ordi-boulanger-nov2026.avif"
+  },
+  {
+   "kind": "actu",
+   "title": "Le Prix Coup de Cœur 2026 de la Chaire Innovations Agrosanté récompense le groupe Boscia !",
+   "url": "https://fondation-institut-agro.fr/le-prix-coup-de-coeur-2026-de-la-chaire-innovations-agrosante-recompense-le-groupe-boscia/",
+   "date": "2026-11-30T11:07:19.000Z",
+   "summary": "Dans le cadre de l’unité d’enseignement « Plantes à Parfum, Aromatiques et Médicinales (PPAM) », du Master 1 Horticulture de L’Institut Agro Rennes-Angers, la Chaire Innovations Agrosanté a remis le…",
+   "id": "fon-le-prix-coup-de-coeur-2026-de-la-chaire-innovations-agrosante-recompen",
+   "source": "fondation",
+   "firstSeen": "2026-12-01T23:06:57.615Z",
+   "image": "https://fondation-institut-agro.fr/wp-content/uploads/2026/11/prix-coup-de-coeur-chaire-innovations-sante.avif"
   },
   {
    "kind": "actu",
@@ -306,17 +370,6 @@
    "id": "dij-ag-envie-de-decouvrir-nos-formations-rencontrons-nous",
    "source": "dijon",
    "firstSeen": "2026-11-23T06:02:20.877Z"
-  },
-  {
-   "kind": "actu",
-   "title": "Les lives thématiques de l'Institut Agro Dijon",
-   "url": "https://institut-agro-dijon.fr/actualites/les-lives-thematiques-de-linstittut-agro-dijon",
-   "summary": "Le concept est simple : une présentation par thématique et la possibilité de poser toutes vos questions.19 novembre 2026 “Ingénieur agro par apprentissage” à partir de 18H30 sur notre chaine…",
-   "id": "dij-les-lives-thematiques-de-linstittut-agro-dijon",
-   "source": "dijon",
-   "firstSeen": "2026-11-04T05:36:11.700Z",
-   "date": "2026-11-19T13:41:00.000Z",
-   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/b/4/csm_JPO25_bandeauWEB_fc759c2478.png"
   },
   {
    "date": "2026-11-19",
