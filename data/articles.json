@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T05:35:38.085Z",
+ "updatedAt": "2026-12-01T05:36:14.603Z",
  "sources": {
   "montpellier": {
    "ok": true,
@@ -34,12 +34,17 @@
    "failDays": 0
   },
   "fondation": {
-   "ok": true,
-   "actus": 10,
+   "ok": false,
+   "actus": 0,
    "agenda": 1,
-   "errors": [],
+   "errors": [
+    "actus : https://fondation-institut-agro.fr/feed/ injoignable (pas de réponse en 20 s)"
+   ],
    "count": 15,
-   "failDays": 0
+   "problem": "ses actus n'ont pas pu être lues : le site n'a pas répondu à temps",
+   "failDays": 1,
+   "lastFailDay": "2026-12-01",
+   "failingSince": "2026-12-01"
   }
  },
  "articles": [
@@ -52,7 +57,7 @@
    "title": "Colloque “Décalage entre risque climatique modélisé et perçu : Comment concilier données scientifiques et savoirs locaux pour une agriculture résiliente ?”",
    "url": "https://fondation-institut-agro.fr/event/colloque-decalage-entre-risque-climatique-modelise-et-percu-comment-concilier-donnees-scientifiques-et-savoirs-locaux-pour-une-agriculture-resiliente/",
    "id": "fon-ag-colloque-risque-climatique",
-   "image": "https://fondation-institut-agro.fr/wp-content/uploads/2026/09/Colloque-DECALAGE-ENTRE-RISQUE-CLIMATIQUE-MODELISE-ET-PERCU-janvier-2027.avif",
+   "image": "https://fondation-institut-agro.fr/wp-content/uploads/2026/09/Colloque-DECALAGE-ENTRE-RISQUE-CLIMATIQUE-MODELISE-ET-PERCU-janvier-2027-1024x1024.avif",
    "firstSeen": "2026-10-21T00:00:00.000Z"
   },
   {
@@ -105,7 +110,7 @@
   },
   {
    "kind": "agenda",
-   "title": "Vinidays, lancement de la 1ère édition du festival dédié aux savoirs et aux solutions sur la vigne et le vin",
+   "title": "Vinidays, lancement de la 1re édition du festival dédié aux savoirs et aux solutions sur la vigne et le vin",
    "url": "https://www.institut-agro-montpellier.fr/agenda/vinidays-festival-vigne-vin",
    "date": "2026-12-07",
    "endDate": "2026-12-11",
@@ -915,7 +920,7 @@
    "title": "L'alliance ELLS Universities labellisée Université européenne",
    "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/lalliance-ells-universities-labellisee-universite-europeenne",
    "id": "ia-ells-universite-europeenne",
-   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/ells.jpg?itok=2RpOKMyD",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/ells.jpg?itok=W80BSnmm",
    "firstSeen": "2026-10-21T00:00:00.000Z"
   },
   {
@@ -926,7 +931,7 @@
    "title": "L'Institut Agro et l'Acta - les instituts techniques agricoles",
    "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/linstitut-agro-et-lacta-les-instituts-techniques-agricoles",
    "id": "ia-acta-instituts-techniques",
-   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/actualites/actu_signatureACTA.jpg?itok=bhaS_8R0",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/actualites/actu_signatureACTA.jpg?itok=IwHtGncN",
    "firstSeen": "2026-10-21T00:00:00.000Z"
   },
   {
@@ -973,7 +978,7 @@
    "title": "Contribution aux ODD : l'Institut Agro, 9e au monde et 1er en Europe",
    "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/contribution-aux-odd-linstitut-agro-9e-au-monde-et-1er-en-europe",
    "id": "ia-odd-9e-monde",
-   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/act.png?itok=UB5t-GRD",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/act.png?itok=Gf_f8WNR",
    "firstSeen": "2026-10-21T00:00:00.000Z"
   },
   {
@@ -1075,7 +1080,7 @@
    "title": "7 parcours de bachelor agro dès la rentrée 2026",
    "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/7-parcours-de-bachelor-agro-des-la-rentree-2026",
    "id": "ia-7-parcours-bachelor-agro",
-   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/FocusBachelorAgro%20_%20ana-maria-berbec-MDmK6VcBJbE-unsplash.jpg?itok=25Wrzh5r",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/FocusBachelorAgro%20_%20ana-maria-berbec-MDmK6VcBJbE-unsplash.jpg?itok=XG7Zzv7M",
    "firstSeen": "2026-10-21T00:00:00.000Z"
   },
   {
@@ -1144,7 +1149,7 @@
    "title": "Classements thématiques internationaux",
    "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/classements-thematiques-internationaux-0",
    "id": "ia-classements-thematiques",
-   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/classements2026.jpg?itok=HeIKFrt0",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/classements2026.jpg?itok=WAMR-pvH",
    "firstSeen": "2026-10-21T00:00:00.000Z"
   },
   {
@@ -1227,7 +1232,7 @@
    "title": "Salon International de l'Agriculture",
    "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/salon-international-de-lagriculture-0",
    "id": "ia-salon-agriculture-2026",
-   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/SIA-2026-Institut-Agro.png?itok=Hjm0nQal",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/SIA-2026-Institut-Agro.png?itok=ZRtJnLQZ",
    "firstSeen": "2026-10-21T00:00:00.000Z"
   },
   {
