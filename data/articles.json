@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T00:16:50.968Z",
+ "updatedAt": "2026-12-02T03:26:27.493Z",
  "sources": {
   "montpellier": {
    "ok": true,
@@ -26,20 +26,31 @@
    "failDays": 0
   },
   "dijon": {
-   "ok": true,
-   "actus": 30,
-   "agenda": 10,
-   "errors": [],
+   "ok": false,
+   "actus": 0,
+   "agenda": 0,
+   "errors": [
+    "actus : aucun contenu trouvé (la page a peut-être changé)"
+   ],
    "count": 35,
-   "failDays": 0
+   "problem": "ses actus n'ont pas pu être lues : la page ne contient plus de contenus lisibles (sa mise en page a peut-être changé)",
+   "failDays": 1,
+   "lastFailDay": "2026-12-02",
+   "failingSince": "2026-12-02"
   },
   "fondation": {
-   "ok": true,
-   "actus": 10,
-   "agenda": 1,
-   "errors": [],
+   "ok": false,
+   "actus": 0,
+   "agenda": 0,
+   "errors": [
+    "actus : aucun contenu trouvé (la page a peut-être changé)",
+    "agenda : aucun contenu trouvé (la page a peut-être changé)"
+   ],
    "count": 17,
-   "failDays": 0
+   "problem": "la page ne contient plus de contenus lisibles (sa mise en page a peut-être changé)",
+   "failDays": 1,
+   "lastFailDay": "2026-12-02",
+   "failingSince": "2026-12-02"
   }
  },
  "articles": [
