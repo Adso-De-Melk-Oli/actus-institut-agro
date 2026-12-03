@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:35:39.235Z",
+ "updatedAt": "2026-12-03T04:15:42.999Z",
  "sources": {
   "montpellier": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 5,
    "agenda": 5,
    "errors": [],
-   "count": 28,
+   "count": 30,
    "failDays": 0
   },
   "institut": {
@@ -105,6 +105,18 @@
   },
   {
    "kind": "agenda",
+   "title": "Soutenance de thèse de Julien Amelin",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-julien-amelin",
+   "date": "2026-12-10",
+   "place": "Amphithéâtre Camille Moule, campus de Rennes",
+   "summary": "Évaluation de scénarios de séquestration du carbone dans les sols et la végétation en appui aux politiques publiques métropolitaines. Application au territoire de Rennes Métropole",
+   "id": "ren-ag-soutenance-de-these-de-julien-amelin",
+   "source": "rennes",
+   "firstSeen": "2026-12-03T04:15:42.999Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
    "title": "Soutenance de thèse de Coralie Tirlemont",
    "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-coralie-tirlemont",
    "date": "2026-12-09",
@@ -174,6 +186,17 @@
    "source": "rennes",
    "firstSeen": "2026-11-25T05:35:57.502Z",
    "noImage": true
+  },
+  {
+   "kind": "actu",
+   "title": "Cérémonie de remise des diplômes 2026",
+   "url": "https://www.institut-agro-rennes-angers.fr/actualites/ceremonie-de-remise-des-diplomes-2026-0",
+   "date": "2026-12-02",
+   "image": "https://www.institut-agro-rennes-angers.fr/sites/www.institut-agro-rennes-angers.fr/files/images/defaut/Bandeau-RDD-2026-Angers.jpg",
+   "id": "ren-ceremonie-de-remise-des-diplomes-2026-0",
+   "source": "rennes",
+   "summary": "",
+   "firstSeen": "2026-12-03T04:15:42.999Z"
   },
   {
    "kind": "actu",
