@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T04:15:42.999Z",
+ "updatedAt": "2026-12-04T05:32:06.772Z",
  "sources": {
   "montpellier": {
    "ok": true,
@@ -30,7 +30,7 @@
    "actus": 30,
    "agenda": 10,
    "errors": [],
-   "count": 35,
+   "count": 38,
    "failDays": 0
   },
   "fondation": {
@@ -66,6 +66,18 @@
    "id": "mtp-ag-colloque-perception-risques-climatiques-2027",
    "source": "montpellier",
    "firstSeen": "2026-11-13T05:36:04.322Z"
+  },
+  {
+   "kind": "agenda",
+   "title": "Tout savoir sur les épreuves du concours Geipi Polytech",
+   "url": "https://institut-agro-dijon.fr/agenda/tout-savoir-sur-le-concours-geipi-polytech",
+   "date": "2027-01-06",
+   "remote": true,
+   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/f/a/csm_vignoble_84cd4aba92.png",
+   "summary": "Participez au webinaire consacré à l’épreuve écrite du concours Geipi Polytech !",
+   "id": "dij-ag-tout-savoir-sur-le-concours-geipi-polytech",
+   "source": "dijon",
+   "firstSeen": "2026-12-04T05:32:06.772Z"
   },
   {
    "kind": "agenda",
@@ -177,6 +189,28 @@
   },
   {
    "kind": "agenda",
+   "title": "Ingénieur civil ou fonctionnaire ?",
+   "url": "https://institut-agro-dijon.fr/agenda/ingenieur-civil-ou-fonctionnaire",
+   "date": "2026-12-04",
+   "image": "https://institut-agro-dijon.fr/fileadmin/user_upload/Agronomie.jpeg",
+   "summary": "Étudiants civils ou fonctionnaires, les mêmes possibilités de cursus personnalisé, un diplôme unique mais des employeurs différents pour le premier…",
+   "id": "dij-ag-ingenieur-civil-ou-fonctionnaire",
+   "source": "dijon",
+   "firstSeen": "2026-12-04T05:32:06.772Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Pourquoi choisir l'Institut Agro Dijon ?",
+   "url": "https://institut-agro-dijon.fr/formations/pourquoi-linstitut-agro-dijon-ce-qui-nous-distingue-vraiment",
+   "date": "2026-12-03T14:40:00.000Z",
+   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/0/6/csm_Etudiants_de_dos_sur_la_pelouse_6828b96989.jpg",
+   "summary": "Vous hésitez encore... Nous allons vous aider !",
+   "id": "dij-pourquoi-linstitut-agro-dijon-ce-qui-nous-distingue-vraiment",
+   "source": "dijon",
+   "firstSeen": "2026-12-04T05:32:06.772Z"
+  },
+  {
+   "kind": "agenda",
    "title": "Soutenance de thèse de Juan Carlos Ariute Oliveira",
    "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-juan-carlos-ariute-oliveira",
    "date": "2026-12-03",
@@ -186,6 +220,18 @@
    "source": "rennes",
    "firstSeen": "2026-11-25T05:35:57.502Z",
    "noImage": true
+  },
+  {
+   "kind": "actu",
+   "title": "Quelle spécialisation choisir ?",
+   "url": "https://institut-agro-dijon.fr/actualites/3e-annee-du-cursus-ingenieur-quelle-specialisation-choisir",
+   "date": "2026-12-02T14:45:00.000Z",
+   "image": "https://institut-agro-dijon.fr/fileadmin/user_upload/DEVE/specialisation.jpg",
+   "summary": "L'Institut Agro Dijon vous propose :10 dominantes pour la spécialité alimentation durable8 dominantes pour la spécialité agronomieIl s'agit de permettre aux étudiants de préparer leur insertion…",
+   "id": "dij-3e-annee-du-cursus-ingenieur-quelle-specialisation-choisir",
+   "source": "dijon",
+   "firstSeen": "2026-10-24T14:19:18.677Z",
+   "seed": true
   },
   {
    "kind": "actu",
@@ -1201,18 +1247,6 @@
    "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/1/0/csm_AdobeStock_1072497609_7b99a350d7.jpeg",
    "summary": "La spectroscopie infrarouge : une technique au-delà de l'analyse alimentaire La spectroscopie proche infrarouge, ou NIRS, fonctionne en projetant de la lumière sur un échantillon et en analysant la…",
    "id": "dij-detection-virale-par-spectroscopie-infrarouge-une-premiere-dans-les-al",
-   "source": "dijon",
-   "firstSeen": "2026-10-24T14:19:18.677Z",
-   "seed": true
-  },
-  {
-   "kind": "actu",
-   "title": "Quelle spécialisation choisir ?",
-   "url": "https://institut-agro-dijon.fr/actualites/3e-annee-du-cursus-ingenieur-quelle-specialisation-choisir",
-   "date": "2026-03-31T13:45:00.000Z",
-   "image": "https://institut-agro-dijon.fr/fileadmin/user_upload/DEVE/specialisation.jpg",
-   "summary": "L'Institut Agro Dijon vous propose :10 dominantes pour la spécialité alimentation durable8 dominantes pour la spécialité agronomieIl s'agit de permettre aux étudiants de préparer leur insertion…",
-   "id": "dij-3e-annee-du-cursus-ingenieur-quelle-specialisation-choisir",
    "source": "dijon",
    "firstSeen": "2026-10-24T14:19:18.677Z",
    "seed": true
