@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T05:32:06.772Z",
+ "updatedAt": "2026-12-07T05:35:56.998Z",
  "sources": {
   "montpellier": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 5,
    "agenda": 5,
    "errors": [],
-   "count": 30,
+   "count": 33,
    "failDays": 0
   },
   "institut": {
@@ -30,7 +30,7 @@
    "actus": 30,
    "agenda": 10,
    "errors": [],
-   "count": 38,
+   "count": 37,
    "failDays": 0
   },
   "fondation": {
@@ -89,6 +89,42 @@
    "id": "ren-ag-soutenance-de-these-demma-wolton",
    "source": "rennes",
    "firstSeen": "2026-12-01T23:06:57.615Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Soutenance de thèse de Simon Pogu",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-simon-pogu",
+   "date": "2026-12-17",
+   "place": "Amphithéâtre Camille Moule, campus de Rennes",
+   "summary": "Exploration méthodologique de la quantification in vitro de la digestibilité des protéines à l’aide du ¹⁵N comme traceur isotopique stable",
+   "id": "ren-ag-soutenance-de-these-de-simon-pogu",
+   "source": "rennes",
+   "firstSeen": "2026-12-07T05:35:56.998Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Soutenance de thèse de Baptiste Bonnet",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-baptiste-bonnet",
+   "date": "2026-12-17",
+   "place": "Amphithéâtre Pierre Roux, campus de Rennes",
+   "summary": "L’ADN digestif pour décrypter la diversité, structure et résilience des écosystèmes aquatiques des grands fleuves de Guyane",
+   "id": "ren-ag-soutenance-de-these-de-baptiste-bonnet",
+   "source": "rennes",
+   "firstSeen": "2026-12-07T05:35:56.998Z",
+   "noImage": true
+  },
+  {
+   "kind": "agenda",
+   "title": "Soutenance de thèse de Khadidiatou Demba",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-khadidiatou-demba",
+   "date": "2026-12-16",
+   "place": "Amphithéâtre Pierre Roux, campus de Rennes",
+   "summary": "Déterminants génétiques de la vigueur à l’implantation chez le colza en condition de déficit hydrique",
+   "id": "ren-ag-soutenance-de-these-de-khadidiatou-demba",
+   "source": "rennes",
+   "firstSeen": "2026-12-07T05:35:56.998Z",
    "noImage": true
   },
   {
@@ -174,6 +210,18 @@
    "id": "mtp-ag-vinidays-festival-vigne-vin",
    "source": "montpellier",
    "firstSeen": "2026-11-27T05:36:02.529Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Ingénieur civil ou fonctionnaire ?",
+   "url": "https://institut-agro-dijon.fr/actualites/ingenieur-civil-ou-fonctionnaire",
+   "date": "2026-12-04T10:54:00.000Z",
+   "image": "https://institut-agro-dijon.fr/fileadmin/user_upload/Agronomie.jpeg",
+   "summary": "L'Institut Agro Dijon recrute chaque année une centaine d’élèves-ingénieurs agronomes. Parmi eux une quarantaine de places sont réservées pour des élèves fonctionnaires qui travailleront dans les…",
+   "id": "dij-ingenieur-civil-ou-fonctionnaire",
+   "source": "dijon",
+   "firstSeen": "2026-10-24T14:19:18.677Z",
+   "seed": true
   },
   {
    "kind": "agenda",
@@ -1288,18 +1336,6 @@
   },
   {
    "kind": "actu",
-   "title": "Ingénieur civil ou fonctionnaire ?",
-   "url": "https://institut-agro-dijon.fr/actualites/ingenieur-civil-ou-fonctionnaire",
-   "date": "2026-03-15T10:54:00.000Z",
-   "image": "https://institut-agro-dijon.fr/fileadmin/user_upload/Agronomie.jpeg",
-   "summary": "L'Institut Agro Dijon recrute chaque année une centaine d’élèves-ingénieurs agronomes. Parmi eux une quarantaine de places sont réservées pour des élèves fonctionnaires qui travailleront dans les…",
-   "id": "dij-ingenieur-civil-ou-fonctionnaire",
-   "source": "dijon",
-   "firstSeen": "2026-10-24T14:19:18.677Z",
-   "seed": true
-  },
-  {
-   "kind": "actu",
    "title": "Village Goût Nutrition Santé",
    "url": "https://institut-agro-dijon.fr/actualites/village-gout-nutrition-sante",
    "date": "2026-03-13T07:35:00.000Z",
@@ -1391,18 +1427,6 @@
    "id": "fon-chaire-futurs-elevage-eau",
    "image": "https://fondation-institut-agro.fr/wp-content/uploads/2025/12/IMG_6055-scaled.avif",
    "firstSeen": "2026-10-21T00:00:00.000Z"
-  },
-  {
-   "kind": "actu",
-   "title": "Innovation et Éco-Conception nos étudiants primés au Packathon",
-   "url": "https://institut-agro-dijon.fr/actualites/innovation-et-eco-conception-nos-etudiants-primes-au-packathon",
-   "date": "2025-12-05T09:20:00.000Z",
-   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/8/0/csm_Foodpack_ad1026aac9.jpg",
-   "summary": "Qu’est-ce que le Packathon™ ? Inspiré du format hackathon, le Packathon™ a réuni étudiants, industriels et experts pour relever des défis concrets liés à l’emballage : efficience des machines…",
-   "id": "dij-innovation-et-eco-conception-nos-etudiants-primes-au-packathon",
-   "source": "dijon",
-   "firstSeen": "2026-10-24T14:19:18.677Z",
-   "seed": true
   }
  ]
 }
