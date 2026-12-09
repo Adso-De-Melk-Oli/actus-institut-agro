@@ -1,8 +1,8 @@
 {
- "digestFor": "2026-12-08",
- "sentAt": "2026-12-08T06:00:01.816Z",
- "subject": "Actus Institut Agro · mardi 8 décembre · 3 événements sur les campus aujourd'hui",
- "windowTo": "2026-12-08T06:00:00.000Z",
+ "digestFor": "2026-12-09",
+ "sentAt": "2026-12-09T06:00:02.174Z",
+ "subject": "Actus Institut Agro · mercredi 9 décembre · 2 événements sur les campus aujourd'hui",
+ "windowTo": "2026-12-09T06:00:00.000Z",
  "alerts": {
   "institut": {
    "since": "2026-11-18",
