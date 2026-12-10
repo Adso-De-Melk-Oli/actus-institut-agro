@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-10T05:59:44.741Z",
+ "updatedAt": "2026-12-10T23:26:58.961Z",
  "sources": {
   "montpellier": {
    "ok": true,
-   "actus": 8,
+   "actus": 6,
    "agenda": 10,
    "errors": [],
-   "count": 24,
+   "count": 26,
    "failDays": 0
   },
   "rennes": {
@@ -38,11 +38,23 @@
    "actus": 10,
    "agenda": 1,
    "errors": [],
-   "count": 17,
+   "count": 16,
    "failDays": 0
   }
  },
  "articles": [
+  {
+   "kind": "agenda",
+   "title": "Journée Portes Ouvertes à Florac - édition 2027",
+   "url": "https://www.institut-agro-montpellier.fr/agenda/journee-portes-ouvertes-florac-2027",
+   "date": "2027-02-20",
+   "place": "Institut Agro - Campus de Florac · 9 rue Célestin Freinet 48400 Florac-Trois-Rivières",
+   "image": "https://www.institut-agro-montpellier.fr/sites/supagro/files/styles/max_1440x940/public/media/2026/12/10/visuel-site_jpo-2027.png.webp?itok=iv34_N8C",
+   "summary": "L’Institut Agro - Campus de Florac organise sa journée Portes Ouvertes le samedi 20 février, une occasion unique de découvrir les licences professionnelles “Coordination de projets en éducation à…",
+   "id": "mtp-ag-journee-portes-ouvertes-florac-2027",
+   "source": "montpellier",
+   "firstSeen": "2026-12-10T23:26:58.961Z"
+  },
   {
    "date": "2027-01-21",
    "kind": "agenda",
@@ -66,6 +78,19 @@
    "id": "mtp-ag-colloque-perception-risques-climatiques-2027",
    "source": "montpellier",
    "firstSeen": "2026-11-13T05:36:04.322Z"
+  },
+  {
+   "kind": "agenda",
+   "title": "Le salon de l’enseignement supérieur de Montpellier : un moment clé du parcours d’orientation",
+   "url": "https://www.institut-agro-montpellier.fr/agenda/le-salon-de-lenseignement-superieur-de-montpellier-un-moment-cle-du-parcours-dorientation",
+   "date": "2027-01-14",
+   "endDate": "2027-01-16",
+   "place": "Parc des expositions de Montpellier Route de la Foire 34470 Pérols",
+   "image": "https://www.institut-agro-montpellier.fr/sites/supagro/files/styles/max_1440x940/public/media/2026/12/10/Montpellier_27_500x262.png.webp?itok=bRvNpzIP",
+   "summary": "Le Salon de l'enseignement supérieur à Montpellier s’installe au Parc des expositions pour sa 37ème édition du 14 au 16 janvier 2027 ! L’Institut Agro Montpellier participe à ce rendez-vous…",
+   "id": "mtp-ag-le-salon-de-lenseignement-superieur-de-montpellier-un-moment-cle-du-pa",
+   "source": "montpellier",
+   "firstSeen": "2026-12-10T23:26:58.961Z"
   },
   {
    "kind": "agenda",
@@ -1438,17 +1463,6 @@
    "source": "dijon",
    "firstSeen": "2026-10-24T14:19:18.677Z",
    "seed": true
-  },
-  {
-   "date": "2025-12-10T15:14:00.000Z",
-   "kind": "actu",
-   "source": "fondation",
-   "summary": "Retour sur une journée de la chaire autour de la gestion de l'eau en élevage.",
-   "title": "Chaire Futurs d’élevage : retour sur une journée consacrée à l’eau dans les entreprises d’élevage",
-   "url": "https://fondation-institut-agro.fr/chaire-futurs-delevage-retour-sur-une-journee-consacree-a-leau-dans-les-entreprises-delevage/",
-   "id": "fon-chaire-futurs-elevage-eau",
-   "image": "https://fondation-institut-agro.fr/wp-content/uploads/2025/12/IMG_6055-scaled.avif",
-   "firstSeen": "2026-10-21T00:00:00.000Z"
   }
  ]
 }
