@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-11T01:58:11.305Z",
+ "updatedAt": "2026-12-11T21:22:17.705Z",
  "sources": {
   "montpellier": {
    "ok": true,
-   "actus": 6,
+   "actus": 5,
    "agenda": 10,
    "errors": [],
-   "count": 26,
+   "count": 28,
    "failDays": 0
   },
   "rennes": {
@@ -22,7 +22,7 @@
    "actus": 6,
    "agenda": 0,
    "errors": [],
-   "count": 8,
+   "count": 9,
    "failDays": 0
   },
   "dijon": {
@@ -30,7 +30,7 @@
    "actus": 30,
    "agenda": 10,
    "errors": [],
-   "count": 37,
+   "count": 36,
    "failDays": 0
   },
   "fondation": {
@@ -43,6 +43,18 @@
   }
  },
  "articles": [
+  {
+   "kind": "agenda",
+   "title": "Journée Scientifique Vigne-Vin – Le numérique et la modélisation",
+   "url": "https://www.institut-agro-montpellier.fr/agenda/journee-scientifique-vigne-vin-numerique-modelisation",
+   "date": "2027-03-11",
+   "place": "Institut Agro Montpellier · Campus La Gaillarde",
+   "image": "https://www.institut-agro-montpellier.fr/sites/supagro/files/styles/max_1440x940/public/media/2026/12/11/bandeau-jsvv-2027.jpg.webp?itok=NLlAlsoO",
+   "summary": "L’Institut Agro Montpellier accueille une journée scientifique consacrée au numérique et à la modélisation dans la filière vitivinicole. Organisée conjointement par L’Institut Agro Montpellier…",
+   "id": "mtp-ag-journee-scientifique-vigne-vin-numerique-modelisation",
+   "source": "montpellier",
+   "firstSeen": "2026-12-11T21:22:17.705Z"
+  },
   {
    "kind": "agenda",
    "title": "Journée Portes Ouvertes à Florac - édition 2027",
@@ -163,6 +175,28 @@
    "source": "rennes",
    "firstSeen": "2026-11-25T05:35:57.502Z",
    "noImage": true
+  },
+  {
+   "kind": "actu",
+   "title": "Programme Erasmus+ : le Pôle Tropiques et Méditerranée au cœur de la coopération avec l’Université de Sarajevo – Bosnie-Herzégovine",
+   "url": "https://www.institut-agro-montpellier.fr/actualites/mobilite-erasmus-institut-agro-sarajevo",
+   "date": "2026-12-11T07:51:07.000Z",
+   "summary": "Du 30 novembre au 4 décembre 2026, l’Institut Agro Montpellier a accueilli sur le Campus de Lavalette deux enseignants-chercheurs de la Faculté d’agriculture et des sciences alimentaires de…",
+   "id": "mtp-mobilite-erasmus-institut-agro-sarajevo",
+   "source": "montpellier",
+   "firstSeen": "2026-12-11T21:22:17.705Z",
+   "image": "https://www.institut-agro-montpellier.fr/sites/supagro/files/styles/max_1440x940/public/media/2026/12/11/erasmus-mic-sarajevo.jpg.webp?itok=cLgsmCTA"
+  },
+  {
+   "kind": "actu",
+   "title": "agro en vrai : ingénieurs dans un monde vivant",
+   "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/agro-en-vrai-ingenieurs-dans-un-monde-vivant",
+   "date": "2026-12-11",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/ACTU-AGROENVRAI.png?itok=hySpXAbL",
+   "summary": "Une campagne nationale pour révéler la vraie nature des ingénieurs agro",
+   "id": "ia-agro-en-vrai-ingenieurs-dans-un-monde-vivant",
+   "source": "institut",
+   "firstSeen": "2026-12-11T21:22:17.705Z"
   },
   {
    "kind": "agenda",
@@ -1448,18 +1482,6 @@
    "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/5/2/csm__Z6A4149-web_d736f94d25.jpg",
    "summary": "Une matinée d’échange réunissant nos élèves ingénieurs en alimentation durable et huit de nos alumni. Des témoignages illustrant la diversité des métiers de l'emballage : gestion de projets R&D…",
    "id": "dij-journee-anniversaire-nos-alumni-de-la-dominante-foodpack-partagent-leu",
-   "source": "dijon",
-   "firstSeen": "2026-10-24T14:19:18.677Z",
-   "seed": true
-  },
-  {
-   "kind": "actu",
-   "title": "L'énergie de demain se cultive aujourd'hui !",
-   "url": "https://institut-agro-dijon.fr/actualites/lenergie-de-demain-se-cultive-aujourdhui",
-   "date": "2025-12-11T09:33:00.000Z",
-   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/8/e/csm_AgroEnergie_2025-0055-HD_0f1060a578.jpg",
-   "summary": "Ces rencontres ont mis la lumière sur la façon dont l'agriculture pouvait être actrice de la production d'énergies renouvelables.Au programme : Méthanisation et agrivoltaïsme : deux filières…",
-   "id": "dij-lenergie-de-demain-se-cultive-aujourdhui",
    "source": "dijon",
    "firstSeen": "2026-10-24T14:19:18.677Z",
    "seed": true
