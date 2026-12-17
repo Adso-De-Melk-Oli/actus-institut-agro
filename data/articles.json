@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T05:35:53.073Z",
+ "updatedAt": "2026-12-17T05:35:43.277Z",
  "sources": {
   "montpellier": {
    "ok": true,
@@ -14,7 +14,7 @@
    "actus": 5,
    "agenda": 5,
    "errors": [],
-   "count": 35,
+   "count": 36,
    "failDays": 0
   },
   "institut": {
@@ -103,6 +103,18 @@
    "id": "mtp-ag-le-salon-de-lenseignement-superieur-de-montpellier-un-moment-cle-du-pa",
    "source": "montpellier",
    "firstSeen": "2026-12-10T23:26:58.961Z"
+  },
+  {
+   "kind": "agenda",
+   "title": "Soutenance de thèse de Mohamed-Yosri Zanni",
+   "url": "https://www.institut-agro-rennes-angers.fr/agenda/soutenance-de-these-de-mohamed-yosri-zanni",
+   "date": "2027-01-07",
+   "place": "Amphithéâtre Camille Moule, campus de Rennes",
+   "summary": "Transport, dégradation et empreintes spatio-temporelles de l’ADN environnemental dans le golfe de Gascogne : implications pour l’interprétation de la biodiversité et l’estimation de l’abondance",
+   "id": "ren-ag-soutenance-de-these-de-mohamed-yosri-zanni",
+   "source": "rennes",
+   "firstSeen": "2026-12-17T05:35:43.277Z",
+   "noImage": true
   },
   {
    "kind": "agenda",
