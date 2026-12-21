@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:36:09.344Z",
+ "updatedAt": "2026-12-21T05:36:09.576Z",
  "sources": {
   "montpellier": {
    "ok": true,
@@ -12,9 +12,9 @@
   "rennes": {
    "ok": true,
    "actus": 5,
-   "agenda": 5,
+   "agenda": 3,
    "errors": [],
-   "count": 36,
+   "count": 37,
    "failDays": 0
   },
   "institut": {
@@ -22,7 +22,7 @@
    "actus": 6,
    "agenda": 0,
    "errors": [],
-   "count": 9,
+   "count": 11,
    "failDays": 0
   },
   "dijon": {
@@ -127,6 +127,28 @@
    "id": "dij-ag-tout-savoir-sur-le-concours-geipi-polytech",
    "source": "dijon",
    "firstSeen": "2026-12-04T05:32:06.772Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Meilleurs voeux 2027",
+   "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/meilleurs-voeux-2027",
+   "date": "2026-12-18",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/Voeux2027.jpg?itok=wnSfNNHL",
+   "summary": "Une empreinte vivante, un avenir fertile",
+   "id": "ia-meilleurs-voeux-2027",
+   "source": "institut",
+   "firstSeen": "2026-12-21T05:36:09.576Z"
+  },
+  {
+   "kind": "actu",
+   "title": "Résultats des élections statutaires 2026",
+   "url": "https://www.institut-agro.fr/fr/toutes-les-actualites/resultats-des-elections-statutaires-2026",
+   "date": "2026-12-18",
+   "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/Elections%202026.png?itok=vEekJHgA",
+   "summary": "Nos instances se renouvellent : découvrez les résultats des élections",
+   "id": "ia-resultats-des-elections-statutaires-2026",
+   "source": "institut",
+   "firstSeen": "2026-12-21T05:36:09.576Z"
   },
   {
    "kind": "agenda",
@@ -360,6 +382,17 @@
    "id": "dij-ag-ingenieur-civil-ou-fonctionnaire",
    "source": "dijon",
    "firstSeen": "2026-12-04T05:32:06.772Z"
+  },
+  {
+   "kind": "actu",
+   "title": "L'Institut Agro Rennes-Angers au SIVAL 2027",
+   "url": "https://www.institut-agro-rennes-angers.fr/actualites/linstitut-agro-rennes-angers-au-sival-2027",
+   "date": "2026-12-04",
+   "image": "https://www.institut-agro-rennes-angers.fr/sites/www.institut-agro-rennes-angers.fr/files/images/actualites/bandeaux/SIVAL-2027.jpg",
+   "id": "ren-linstitut-agro-rennes-angers-au-sival-2027",
+   "source": "rennes",
+   "summary": "",
+   "firstSeen": "2026-12-21T05:36:09.576Z"
   },
   {
    "kind": "actu",
