@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T05:36:01.062Z",
+ "updatedAt": "2026-12-23T05:36:02.512Z",
  "sources": {
   "montpellier": {
    "ok": false,
@@ -11,8 +11,8 @@
    ],
    "count": 28,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 1,
-   "lastFailDay": "2026-12-22",
+   "failDays": 2,
+   "lastFailDay": "2026-12-23",
    "failingSince": "2026-12-22"
   },
   "rennes": {
@@ -42,9 +42,9 @@
   "fondation": {
    "ok": true,
    "actus": 10,
-   "agenda": 1,
+   "agenda": 2,
    "errors": [],
-   "count": 16,
+   "count": 17,
    "failDays": 0
   }
  },
@@ -60,6 +60,18 @@
    "id": "mtp-ag-journee-scientifique-vigne-vin-numerique-modelisation",
    "source": "montpellier",
    "firstSeen": "2026-12-11T21:22:17.705Z"
+  },
+  {
+   "kind": "agenda",
+   "title": "La chaire emballages 3R vous donne rendez-vous le jeudi 4 mars 2027 à l’Institut Agro Dijon pour une nouvelle édition de la Journée Pack !",
+   "url": "https://fondation-institut-agro.fr/event/la-chaire-emballages-3r-vous-donne-rendez-vous-le-jeudi-4-mars-2027-a-linstitut-agro-dijon-pour-une-nouvelle-edition-de-la-journee-pack/",
+   "date": "2027-03-04",
+   "place": "L’Institut Agro Dijon · 26 Bd Dr Petitjean",
+   "image": "https://fondation-institut-agro.fr/wp-content/plugins/the-events-calendar/src/resources/images/tribe-loading.gif",
+   "summary": "| 10h00 - 16h00 26 Bd Dr Petitjean Dijon , 21000 France Cette année, nous nous intéresserons à une question au cœur des enjeux de la filière : ♻️ Le recyclage d’aujourd’hui... Gratuit En savoir plus »",
+   "id": "fon-ag-la-chaire-emballages-3r-vous-donne-rendez-vous-le-jeudi-4-mars-2027-a-",
+   "source": "fondation",
+   "firstSeen": "2026-12-23T05:36:02.512Z"
   },
   {
    "kind": "agenda",
