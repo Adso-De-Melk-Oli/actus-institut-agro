@@ -1,12 +1,16 @@
 {
- "digestFor": "2026-12-22",
- "sentAt": "2026-12-22T06:00:01.393Z",
- "subject": "Actus Institut Agro · mardi 22 décembre · rien de nouveau",
- "windowTo": "2026-12-22T06:00:00.000Z",
+ "digestFor": "2026-12-23",
+ "sentAt": "2026-12-23T06:00:05.223Z",
+ "subject": "Actus Institut Agro · mercredi 23 décembre · 1 date d'agenda",
+ "windowTo": "2026-12-23T06:00:00.000Z",
  "alerts": {
   "institut": {
    "since": "2026-11-18",
    "at": "2026-11-19"
+  },
+  "montpellier": {
+   "since": "2026-12-22",
+   "at": "2026-12-23"
   }
  }
 }
