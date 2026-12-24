@@ -1,41 +1,27 @@
 {
- "forDate": "2026-12-23",
- "builtAt": "2026-12-23T05:36:02.512Z",
- "empty": false,
+ "forDate": "2026-12-24",
+ "builtAt": "2026-12-24T05:36:01.296Z",
+ "empty": true,
  "window": {
-  "from": "2026-12-22T06:00:00.000Z",
-  "to": "2026-12-23T06:00:00.000Z"
+  "from": "2026-12-23T06:00:00.000Z",
+  "to": "2026-12-24T06:00:00.000Z"
  },
  "counts": {
   "actus": 0,
-  "agenda": 1,
+  "agenda": 0,
   "today": 0,
   "remote": 0,
   "week": 0
  },
- "subject": "Actus Institut Agro · mercredi 23 décembre · 1 date d'agenda",
- "html": "<div style=\"background-color:#f5f5f7;padding:28px 12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif\"><table role=\"presentation\" align=\"center\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:640px;margin:0 auto\"><tr><td>\n<div style=\"font-size:13px;font-weight:700;color:#86868b;text-transform:uppercase;letter-spacing:.08em;padding:0 6px\">mercredi 23 décembre</div>\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin:4px 0 22px\"><tr><td width=\"56\" valign=\"middle\" style=\"padding:0 0 0 6px\"><img src=\"cid:att0\" width=\"48\" height=\"48\" alt=\"L'Institut Agro\" style=\"display:block;width:48px;height:48px;border:0\"></td><td style=\"padding:0 6px;font-size:34px;font-weight:800;letter-spacing:-.03em;color:#F8AC00\">Actus <span style=\"font-weight:300;color:#d9d9de\">|</span> L'Institut Agro</td></tr></table>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td bgcolor=\"#ffffff\" style=\"background-color:#ffffff;border-radius:22px;padding:28px 28px 30px\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin:34px 0 4px\"><tr><td width=\"5\" bgcolor=\"#0e7f81\" style=\"background-color:#0e7f81;border-radius:3px\">&nbsp;</td><td style=\"padding:2px 0 2px 12px;font-size:21px;font-weight:800;color:#1d1d1f;letter-spacing:-.01em\">Fondation de l'Institut Agro</td></tr></table><div style=\"font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#86868b;margin:14px 0 0\">Nouvelle date d'agenda</div><div style=\"padding:18px 0\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td width=\"132\" valign=\"top\" style=\"padding:0 16px 0 0\"><img src=\"cid:att1\" width=\"120\" height=\"80\" alt=\"\" style=\"display:block;width:120px;height:80px;border:0;border-radius:10px\"></td><td valign=\"top\"><div style=\"font-size:13px;color:#a35d00;font-weight:700;margin:0 0 5px\">jeudi 4 mars · L’Institut Agro Dijon · 26 Bd Dr Petitjean</div><a href=\"https://fondation-institut-agro.fr/event/la-chaire-emballages-3r-vous-donne-rendez-vous-le-jeudi-4-mars-2027-a-linstitut-agro-dijon-pour-une-nouvelle-edition-de-la-journee-pack/\" style=\"font-size:17px;font-weight:700;color:#1d1d1f;text-decoration:none;line-height:1.3\">La chaire emballages 3R vous donne rendez-vous le jeudi 4 mars 2027 à l’Institut Agro Dijon pour une nouvelle édition de la Journée Pack !</a><div style=\"font-size:14px;color:#55555c;line-height:1.5;margin-top:6px\">| 10h00 - 16h00 26 Bd Dr Petitjean Dijon , 21000 France Cette année, nous nous intéresserons à une question au cœur des enjeux de la filière : ♻️ Le recyclage d’aujourd’hui... Gratuit En savoir plus »</div></td></tr></table></div><div style=\"font-size:13px;color:#a35d00;margin:26px 0 0\">Relevé incomplet ce matin pour : Institut Agro Montpellier.</div></td></tr></table>\n<div style=\"font-size:13px;color:#86868b;line-height:1.5;margin:20px 6px 0\">Nouveautés relevées depuis le mardi 22 décembre à 07 h 00.<br><a href=\"https://adso-de-melk-oli.github.io/actus-institut-agro/\" style=\"color:#0071e3;font-weight:600\">Ouvrir le fil complet</a></div>\n</td></tr></table></div>",
- "text": "Actus | L'Institut Agro — mercredi 23 décembre\n\nFONDATION DE L'INSTITUT AGRO\n- [Agenda, jeudi 4 mars] La chaire emballages 3R vous donne rendez-vous le jeudi 4 mars 2027 à l’Institut Agro Dijon pour une nouvelle édition de la Journée Pack !\n  https://fondation-institut-agro.fr/event/la-chaire-emballages-3r-vous-donne-rendez-vous-le-jeudi-4-mars-2027-a-linstitut-agro-dijon-pour-une-nouvelle-edition-de-la-journee-pack/\n\nRelevé incomplet ce matin pour : Institut Agro Montpellier.\n\nFil complet : https://adso-de-melk-oli.github.io/actus-institut-agro/",
+ "subject": "Actus Institut Agro · jeudi 24 décembre · rien de nouveau",
+ "html": "<div style=\"background-color:#f5f5f7;padding:28px 12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif\"><table role=\"presentation\" align=\"center\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"max-width:640px;margin:0 auto\"><tr><td>\n<div style=\"font-size:13px;font-weight:700;color:#86868b;text-transform:uppercase;letter-spacing:.08em;padding:0 6px\">jeudi 24 décembre</div>\n<table role=\"presentation\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\" style=\"margin:4px 0 22px\"><tr><td width=\"56\" valign=\"middle\" style=\"padding:0 0 0 6px\"><img src=\"cid:att0\" width=\"48\" height=\"48\" alt=\"L'Institut Agro\" style=\"display:block;width:48px;height:48px;border:0\"></td><td style=\"padding:0 6px;font-size:34px;font-weight:800;letter-spacing:-.03em;color:#F8AC00\">Actus <span style=\"font-weight:300;color:#d9d9de\">|</span> L'Institut Agro</td></tr></table>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" border=\"0\"><tr><td bgcolor=\"#ffffff\" style=\"background-color:#ffffff;border-radius:22px;padding:28px 28px 30px\"><div style=\"font-size:17px;color:#1d1d1f;margin:30px 0 6px;font-weight:700\">Rien de nouveau depuis le dernier digest.</div><div style=\"font-size:14px;color:#55555c\">Aucune actu ni date d'agenda n'a été publiée sur les sites suivis.</div><div style=\"font-size:13px;color:#a35d00;margin:26px 0 0\">Relevé incomplet ce matin pour : Institut Agro Montpellier.</div></td></tr></table>\n<div style=\"font-size:13px;color:#86868b;line-height:1.5;margin:20px 6px 0\">Nouveautés relevées depuis le mercredi 23 décembre à 07 h 00.<br><a href=\"https://adso-de-melk-oli.github.io/actus-institut-agro/\" style=\"color:#0071e3;font-weight:600\">Ouvrir le fil complet</a></div>\n</td></tr></table></div>",
+ "text": "Actus | L'Institut Agro — jeudi 24 décembre\n\nRien de nouveau depuis le dernier digest.\n\nRelevé incomplet ce matin pour : Institut Agro Montpellier.\n\nFil complet : https://adso-de-melk-oli.github.io/actus-institut-agro/",
  "images": [
   {
    "id": "logo",
    "path": "assets/logo-email.png",
    "raw": "https://raw.githubusercontent.com/Adso-De-Melk-Oli/actus-institut-agro/main/assets/logo-email.png"
-  },
-  {
-   "id": "fon-ag-la-chaire-emballages-3r-vous-donne-rendez-vous-le-jeudi-4-mars-2027-a-",
-   "path": "data/thumbs/fon-ag-la-chaire-emballages-3r-vous-donne-rendez-vous-le-jeudi-4-mars-2027-a-.jpg",
-   "raw": "https://raw.githubusercontent.com/Adso-De-Melk-Oli/actus-institut-agro/main/data/thumbs/fon-ag-la-chaire-emballages-3r-vous-donne-rendez-vous-le-jeudi-4-mars-2027-a-.jpg"
   }
  ],
- "alert": {
-  "sources": [
-   {
-    "source": "montpellier",
-    "since": "2026-12-22"
-   }
-  ],
-  "subject": "Actus Institut Agro · alerte : Institut Agro Montpellier injoignable depuis 2 jours",
-  "text": "Le robot de collecte n'arrive plus à lire :\n\n- Institut Agro Montpellier : en échec depuis 2 jours de relevé (depuis le mardi 22 décembre).\n  Cause probable : le site n'a pas répondu à temps.\n  Détail technique — actus : https://www.institut-agro-montpellier.fr/rss.xml injoignable (UND_ERR_CONNECT_TIMEOUT)\n  Détail technique — agenda : https://www.institut-agro-montpellier.fr/agenda/rss.xml injoignable (UND_ERR_CONNECT_TIMEOUT)\n\nSes contenus déjà connus restent affichés sur le site. Si la cause est « 403 » ou « connexion refusée », le site bloque peut-être les robots ; si c'est « aucun contenu trouvé », sa mise en page a probablement changé : il faut ajuster les règles de lecture.\n\nFil : https://adso-de-melk-oli.github.io/actus-institut-agro/\nRelancer un relevé : https://github.com/Adso-De-Melk-Oli/actus-institut-agro/actions/workflows/collect.yml"
- }
+ "alert": null
 }

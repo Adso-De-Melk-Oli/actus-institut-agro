@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T05:36:02.512Z",
+ "updatedAt": "2026-12-24T05:36:01.296Z",
  "sources": {
   "montpellier": {
    "ok": false,
@@ -11,8 +11,8 @@
    ],
    "count": 28,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 2,
-   "lastFailDay": "2026-12-23",
+   "failDays": 3,
+   "lastFailDay": "2026-12-24",
    "failingSince": "2026-12-22"
   },
   "rennes": {
