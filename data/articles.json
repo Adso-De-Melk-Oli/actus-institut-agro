@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T05:36:01.296Z",
+ "updatedAt": "2026-12-25T05:36:00.447Z",
  "sources": {
   "montpellier": {
    "ok": false,
@@ -11,8 +11,8 @@
    ],
    "count": 28,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 3,
-   "lastFailDay": "2026-12-24",
+   "failDays": 4,
+   "lastFailDay": "2026-12-25",
    "failingSince": "2026-12-22"
   },
   "rennes": {
@@ -32,20 +32,32 @@
    "failDays": 0
   },
   "dijon": {
-   "ok": true,
-   "actus": 30,
-   "agenda": 10,
-   "errors": [],
-   "count": 36,
-   "failDays": 0
+   "ok": false,
+   "actus": 0,
+   "agenda": 0,
+   "errors": [
+    "actus : https://institut-agro-dijon.fr/rss.xml injoignable (UND_ERR_CONNECT_TIMEOUT)",
+    "agenda : https://institut-agro-dijon.fr/agenda injoignable (UND_ERR_CONNECT_TIMEOUT)"
+   ],
+   "count": 35,
+   "problem": "le site n'a pas répondu à temps",
+   "failDays": 1,
+   "lastFailDay": "2026-12-25",
+   "failingSince": "2026-12-25"
   },
   "fondation": {
-   "ok": true,
-   "actus": 10,
-   "agenda": 2,
-   "errors": [],
+   "ok": false,
+   "actus": 0,
+   "agenda": 0,
+   "errors": [
+    "actus : 403 sur https://fondation-institut-agro.fr/feed/",
+    "agenda : 403 sur https://fondation-institut-agro.fr/actualites-fondation-institut-agro/"
+   ],
    "count": 17,
-   "failDays": 0
+   "problem": "le site refuse l'accès au robot de lecture",
+   "failDays": 1,
+   "lastFailDay": "2026-12-25",
+   "failingSince": "2026-12-25"
   }
  },
  "articles": [
@@ -1294,17 +1306,6 @@
    "id": "ia-odd-9e-monde",
    "image": "https://www.institut-agro.fr/sites/www.institut-agro.fr/files/styles/format_9_4_large_720x320_image_style/public/images/focus/act.png?itok=lUvnworx",
    "firstSeen": "2026-10-21T00:00:00.000Z"
-  },
-  {
-   "kind": "agenda",
-   "title": "Les secrets du bouchon de liège : comment l'oxygène entre dans votre bouteille de vin",
-   "url": "https://institut-agro-dijon.fr/agenda/les-secrets-du-bouchon-de-liege-comment-loxygene-entre-dans-votre-bouteille-de-vin",
-   "date": "2026-06-24",
-   "image": "https://institut-agro-dijon.fr/fileadmin/_processed_/0/d/csm_Photo_Chanut_Karbowiak_Dijon_cf9cfb8c3b.jpg",
-   "summary": "Pourquoi un vin vieillit-il si différemment selon la façon dont la bouteille est bouchée ? Les chercheurs de l’UMR PAM viennent d'apporter des…",
-   "id": "dij-ag-les-secrets-du-bouchon-de-liege-comment-loxygene-entre-dans-votre-bout",
-   "source": "dijon",
-   "firstSeen": "2026-11-23T06:02:20.877Z"
   },
   {
    "kind": "actu",
