@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T05:35:59.451Z",
+ "updatedAt": "2026-12-30T05:35:51.718Z",
  "sources": {
   "montpellier": {
    "ok": false,
@@ -11,25 +11,37 @@
    ],
    "count": 28,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 6,
-   "lastFailDay": "2026-12-29",
+   "failDays": 7,
+   "lastFailDay": "2026-12-30",
    "failingSince": "2026-12-22"
   },
   "rennes": {
-   "ok": true,
-   "actus": 5,
-   "agenda": 3,
-   "errors": [],
+   "ok": false,
+   "actus": 0,
+   "agenda": 0,
+   "errors": [
+    "actus : https://www.institut-agro-rennes-angers.fr/actualites injoignable (UND_ERR_CONNECT_TIMEOUT)",
+    "agenda : https://www.institut-agro-rennes-angers.fr/agenda injoignable (UND_ERR_CONNECT_TIMEOUT)"
+   ],
    "count": 37,
-   "failDays": 0
+   "problem": "le site n'a pas répondu à temps",
+   "failDays": 1,
+   "lastFailDay": "2026-12-30",
+   "failingSince": "2026-12-30"
   },
   "institut": {
-   "ok": true,
-   "actus": 6,
+   "ok": false,
+   "actus": 0,
    "agenda": 0,
-   "errors": [],
+   "errors": [
+    "actus : https://www.institut-agro.fr/fr/toutes-les-actualites injoignable (UND_ERR_CONNECT_TIMEOUT)",
+    "agenda : https://www.institut-agro.fr/fr injoignable (UND_ERR_CONNECT_TIMEOUT)"
+   ],
    "count": 11,
-   "failDays": 0
+   "problem": "le site n'a pas répondu à temps",
+   "failDays": 1,
+   "lastFailDay": "2026-12-30",
+   "failingSince": "2026-12-30"
   },
   "dijon": {
    "ok": false,
@@ -41,8 +53,8 @@
    ],
    "count": 35,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 3,
-   "lastFailDay": "2026-12-29",
+   "failDays": 4,
+   "lastFailDay": "2026-12-30",
    "failingSince": "2026-12-25"
   },
   "fondation": {
@@ -55,8 +67,8 @@
    ],
    "count": 17,
    "problem": "le site refuse l'accès au robot de lecture",
-   "failDays": 3,
-   "lastFailDay": "2026-12-29",
+   "failDays": 4,
+   "lastFailDay": "2026-12-30",
    "failingSince": "2026-12-25"
   }
  },
