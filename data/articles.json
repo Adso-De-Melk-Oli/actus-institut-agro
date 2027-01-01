@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T05:35:53.095Z",
+ "updatedAt": "2027-01-01T05:36:01.992Z",
  "sources": {
   "montpellier": {
    "ok": false,
@@ -11,8 +11,8 @@
    ],
    "count": 28,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 8,
-   "lastFailDay": "2026-12-31",
+   "failDays": 9,
+   "lastFailDay": "2027-01-01",
    "failingSince": "2026-12-22"
   },
   "rennes": {
@@ -41,8 +41,8 @@
    ],
    "count": 35,
    "problem": "le site n'a pas répondu à temps",
-   "failDays": 5,
-   "lastFailDay": "2026-12-31",
+   "failDays": 6,
+   "lastFailDay": "2027-01-01",
    "failingSince": "2026-12-25"
   },
   "fondation": {
@@ -55,8 +55,8 @@
    ],
    "count": 17,
    "problem": "le site refuse l'accès au robot de lecture",
-   "failDays": 5,
-   "lastFailDay": "2026-12-31",
+   "failDays": 6,
+   "lastFailDay": "2027-01-01",
    "failingSince": "2026-12-25"
   }
  },
